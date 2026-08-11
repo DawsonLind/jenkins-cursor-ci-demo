@@ -1,0 +1,4 @@
+{
+  "name": "jenkins-cursor-ci-demo",
+  "install": "npm ci"
+}
